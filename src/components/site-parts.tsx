@@ -14,6 +14,8 @@ type PlanCardProps = {
   priceNote?: string;
   features?: string[];
   icon?: PlanIcon;
+  ctaLabel?: string;
+  ctaHref?: string;
 };
 
 export function PlanCard({
@@ -24,6 +26,8 @@ export function PlanCard({
   priceNote,
   features = [],
   icon = 'layers',
+  ctaLabel,
+  ctaHref,
 }: PlanCardProps) {
   return (
     <article className="card flex h-full w-full flex-col gap-4 text-left">
@@ -54,6 +58,14 @@ export function PlanCard({
             </li>
           ))}
         </ul>
+      ) : null}
+
+      {ctaLabel && ctaHref ? (
+        <p className="mt-auto pt-2">
+          <a href={ctaHref} className="btn" target="_blank" rel="noreferrer">
+            {ctaLabel}
+          </a>
+        </p>
       ) : null}
     </article>
   );

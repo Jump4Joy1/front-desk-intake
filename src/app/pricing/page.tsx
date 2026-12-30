@@ -89,6 +89,8 @@ export default function PricingPage() {
                 'Month to month',
               ]}
               icon="message"
+              ctaLabel="Start Front Desk"
+              ctaHref="https://buy.stripe.com/8x26oJbt29Epf58e4h5os02"
             />
             <PlanCard
               name="Front Desk Plus"
@@ -102,10 +104,12 @@ export default function PricingPage() {
                 'Calendar booking with your real openings',
               ]}
               icon="phone"
+              ctaLabel="Start Front Desk Plus"
+              ctaHref="https://buy.stripe.com/00waEZgNm7wh5uy4tH5os03"
             />
           </div>
           <p className="measure mt-8 text-base leading-relaxed text-ink">
-            Front Desk plans start direct. To get going, email{' '}
+            Front Desk plans start direct, right from the buttons above. If you would rather ask something first, email{' '}
             <a href="mailto:info@backfortyapps.com">info@backfortyapps.com</a> and Jesse will write back himself.
           </p>
         </div>
@@ -140,6 +144,8 @@ export default function PricingPage() {
                 'The full $499 comes off any build you book within 30 days',
               ]}
               icon="doc"
+              ctaLabel="Book the Blueprint Call"
+              ctaHref="https://buy.stripe.com/28EdRbcx64k52im2lz5os04"
             />
           </div>
         </div>
